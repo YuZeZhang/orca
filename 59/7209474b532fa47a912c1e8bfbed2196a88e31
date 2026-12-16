@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/use-bot-group-composer-transport.test.tsx
+  s_3a49a121415fc5::t_74fd1b431f7ddf 62-83
+src/renderer/src/components/bots/use-bot-group-composer-transport.ts
+  s_3a49a121415fc5::t_795e6f47c3fdc6 291,293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "597209474b532fa47a912c1e8bfbed2196a88e31",
+  "prompts": {},
+  "sessions": {
+    "s_3a49a121415fc5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f93-77b3-7d03-82ad-9b06cbfff4b0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
