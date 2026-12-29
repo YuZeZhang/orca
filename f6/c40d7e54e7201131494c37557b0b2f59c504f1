@@ -1,0 +1,25 @@
+src/renderer/src/components/agent/agent-launch-setup-option-rows.ts
+  s_4b808c35ba869a::t_78ec0efb1cbd03 219-230
+src/renderer/src/components/native-chat/session/options/controls/NativeChatEffortControl.tsx
+  s_4b808c35ba869a::t_b03cbdfa01dc7c 13-14,110-114,152-158
+src/renderer/src/components/native-chat/session/options/controls/NativeChatHarnessSwitcherPopover.tsx
+  s_4b808c35ba869a::t_04b3968b80d598 197-202
+src/renderer/src/components/native-chat/session/options/controls/native-chat-harness-switcher-effort.ts
+  s_4b808c35ba869a::t_cafeb509963076 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "f6c40d7e54e7201131494c37557b0b2f59c504f1",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}
