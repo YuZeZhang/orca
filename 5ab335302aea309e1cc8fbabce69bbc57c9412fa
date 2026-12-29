@@ -1,0 +1,23 @@
+src/renderer/src/components/native-chat/session/options/controls/NativeChatHarnessSwitcherPopover.tsx
+  s_4b808c35ba869a::t_22c60c21b61d3d 35-36,180,209-222,360,365
+src/renderer/src/components/native-chat/session/options/controls/native-chat-harness-switcher-effort.ts
+  s_4b808c35ba869a::t_dc0c8331a31181 9-44
+src/renderer/src/components/native-chat/session/options/controls/native-chat-harness-switcher-options.ts
+  s_4b808c35ba869a::t_202afefc4ff8a0 26,124-132,232,257-258,262-271,291
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "5ab335302aea309e1cc8fbabce69bbc57c9412fa",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
