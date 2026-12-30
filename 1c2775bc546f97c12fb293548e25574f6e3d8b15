@@ -1,0 +1,27 @@
+src/main/runtime/browser/tabs/browser-tab-renderer-close.ts
+  s_4b808c35ba869a::t_64207ea5b19496 51-53
+src/preload/api/window-ui/ui-bridge-tab-and-browser-commands.ts
+  s_4b808c35ba869a::t_212e1ead5de934 45,56
+src/renderer/src/app-shell/ipc-events/browser/browser-tab-close-request.ts
+  s_4b808c35ba869a::t_b3f53bb6d72815 23,52-54,90-91,109-112,122-125
+src/renderer/src/app-shell/ipc-events/browser/browser-tab-close-with-reply.ts
+  s_4b808c35ba869a::t_c73a8267961866 3-6,19,37,56-94,98-101,105-107
+src/renderer/src/store/slices/tabs/pinned-tab-close-confirm.ts
+  s_4b808c35ba869a::t_16be25066d0eeb 11,16-44,87-88,111-120,122-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "1c2775bc546f97c12fb293548e25574f6e3d8b15",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+src/cli/browser/browser-tab.ts
+  s_4b808c35ba869a::t_8216ff481bfb53 1-2,154-193
+src/cli/skills/guides/orca-cli/references/browser.md
+  s_4b808c35ba869a::t_ea2f7285664190 50,67
+src/cli/specs/browser-basic.ts
+  s_4b808c35ba869a::t_e7e6e304ecdf2a 298-303
+src/main/runtime/browser/tabs/browser-tab-close.ts
+  s_4b808c35ba869a::t_5858296e7eb51c 44,183
+src/main/runtime/browser/tabs/browser-tab-renderer-close.ts
+  s_4b808c35ba869a::t_0429c0c04712ee 12-17,51
+src/preload/api/window-ui/ui-bridge-tab-and-browser-commands.ts
+  s_4b808c35ba869a::t_459ac556edc20e 44,54
+src/renderer/src/app-shell/ipc-events/browser/browser-tab-close-request.ts
+  s_4b808c35ba869a::t_631f6ebd2e2970 22,46-52
+src/renderer/src/app-shell/ipc-events/browser/browser-tab-close-with-reply.ts
+  s_4b808c35ba869a::t_002515ba3ac242 14,26-50,52-53,57-73,84
+src/renderer/src/components/terminal-pane/layout/close/PinnedTabCloseDialogSurface.tsx
+  s_4b808c35ba869a::t_3df90ce7a34f59 29,59,61-63,65-73
+src/renderer/src/store/slices/tabs/closing/pinned-tab-close-guard.ts
+  s_4b808c35ba869a::t_dc95853a2c7322 6,61,72
+src/renderer/src/store/slices/tabs/pinned-tab-close-confirm.ts
+  s_4b808c35ba869a::t_3966811f03825b 10,48-79
+src/shared/rpc-contract/browser/browser-interaction-params.ts
+  s_4b808c35ba869a::t_ea793821d3064d 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "21c0e7acfd6992c56b4b17b19fa7e240b0827e10",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

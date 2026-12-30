@@ -1,0 +1,21 @@
+src/main/plugins/view/plugin-html-shot-acts.ts
+  s_4b808c35ba869a::t_340a11bc89b50d 15-16,32-48,52-63,65-77,79-88,90-102,135
+src/preload/plugin-frame-guest.ts
+  s_4b808c35ba869a::t_7015a1710af6d7 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "5b6a42c4d5675b038d5609c07a84c581a6285d6d",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
