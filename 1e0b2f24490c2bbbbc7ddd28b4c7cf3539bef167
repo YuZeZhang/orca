@@ -1,0 +1,19 @@
+src/shared/plugins/languages/protected-copy-keys.json
+  s_18cc07df709f38::t_adf357dd860277 831
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "1e0b2f24490c2bbbbc7ddd28b4c7cf3539bef167",
+  "prompts": {},
+  "sessions": {
+    "s_18cc07df709f38": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c282-0d81-7693-88a0-f563c45ed730",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

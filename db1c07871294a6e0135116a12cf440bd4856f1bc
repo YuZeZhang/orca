@@ -1,0 +1,23 @@
+src/main/telegram/telegram-format.test.ts
+  s_4b808c35ba869a::t_5a1cd285b01123 107-124
+src/main/telegram/telegram-format.ts
+  s_4b808c35ba869a::t_9104db5ca5d2d6 202,206,215
+src/main/telegram/telegram-markdown-code.ts
+  s_4b808c35ba869a::t_4e935739460062 7,42,46-51,59,71-72,88,93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "db1c07871294a6e0135116a12cf440bd4856f1bc",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

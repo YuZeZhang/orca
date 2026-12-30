@@ -1,0 +1,23 @@
+src/cli/browser/browser-format.ts
+  s_4b808c35ba869a::t_e677cfd7259e49 3-6,121
+src/cli/computer/computer-format.ts
+  s_4b808c35ba869a::t_6b700c196fb210 1,70
+src/cli/screenshots/cli-screenshot-temp-file.ts
+  s_4b808c35ba869a::t_0d14aea727da42 11-12,22-48,71-76,81-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "333dfc3a4e81f823a359e7dc5dcc4655b50aaa5a",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+docs/reference/plugin-authoring.md
+  s_4b808c35ba869a::t_debed4cb8c5de1 577
+src/cli/skills/guides/orca-plugin-authoring/references/workflow.md
+  s_4b808c35ba869a::t_9f7f961ea82490 64
+src/main/plugins/view/plugin-html-shot-acts.ts
+  s_4b808c35ba869a::t_f0c8705504232d 11,14,30,32-33,35,69,72-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "58bc9c5c855ea5d28325f1c23517f64e0601caa0",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

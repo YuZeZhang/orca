@@ -1,0 +1,23 @@
+src/cli/browser/browser-tab.ts
+  s_4b808c35ba869a::t_58372976f7f851 1-6,187-208,210-211
+src/main/runtime/desktop-browser-bridge/desktop-browser-bridge-registry.ts
+  s_4b808c35ba869a::t_e9a97c81c6b088 5,42
+src/shared/browser/client-hosting/desktop-browser-bridge-protocol.ts
+  s_4b808c35ba869a::t_3583afa127dee6 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "18aab0b5983f38dbd0c12b93658377fb4216940c",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

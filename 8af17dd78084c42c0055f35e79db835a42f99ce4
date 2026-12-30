@@ -1,0 +1,40 @@
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-manual-switch-mail.test.ts
+  s_d8fa0ff7fb5220::t_2f22dcea7e8549 15
+  s_d8fa0ff7fb5220::t_27b4ec54837f88 553
+  s_d8fa0ff7fb5220::t_a997270fd5cac9 94-95,104
+  s_d8fa0ff7fb5220::t_ab910b9921caf6 169-178,180-182,184-189,191
+  s_d8fa0ff7fb5220::t_14d824aafca3b3 550,554-555
+  s_d8fa0ff7fb5220::t_4e447b5f6bf71b 240-251
+  s_d8fa0ff7fb5220::t_cf341d9f8c1a4e 512-549,551-552,556-561
+  s_d8fa0ff7fb5220::t_ac924ebd29c888 168,179,183,190
+src/main/native-chat/agent-session-journal/journal-sql-status-cuts.ts
+  s_d8fa0ff7fb5220::t_8102694ec43bd9 126-136,159,166,239
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-host-background.ts
+  s_d8fa0ff7fb5220::t_b80e1be32d4419 13-14,22,53,173,175-176,178-184
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-account-verdict.ts
+  s_d8fa0ff7fb5220::t_8c5fcafd311822 35
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-chain.ts
+  s_d8fa0ff7fb5220::t_5cd4cae610bdb0 73-74
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-disposition.ts
+  s_d8fa0ff7fb5220::t_c890b36cebeb41 47-59,61,64-66,133
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-published.ts
+  s_d8fa0ff7fb5220::t_3b9272f62fec04 5,7,29,37-38
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-sweep.ts
+  s_d8fa0ff7fb5220::t_d662ce85804d24 221-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "8af17dd78084c42c0055f35e79db835a42f99ce4",
+  "prompts": {},
+  "sessions": {
+    "s_d8fa0ff7fb5220": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3b96d05d-5d33-440e-bb5a-4f213678e860",
+        "model": "claude-kimi-k3.2-flash"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}

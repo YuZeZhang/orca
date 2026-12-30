@@ -1,0 +1,19 @@
+src/main/runtime/workspaces/process-listing/workspace-overview-part.ts
+  s_41023ace2669cc::t_9e944d5467e42d 95-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "c36617028837fee34116bc584d9bbfdbc8c939be",
+  "prompts": {},
+  "sessions": {
+    "s_41023ace2669cc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "652ee914-5d52-4610-ad11-4c1da4965f4a",
+        "model": "claude-kimi-k3.2-flash"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
