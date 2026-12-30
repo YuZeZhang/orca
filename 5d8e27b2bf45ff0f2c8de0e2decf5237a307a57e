@@ -1,0 +1,35 @@
+docs/reference/plugin-authoring.md
+  s_4b808c35ba869a::t_ba6a4f4e5f1ea7 571,574-579
+src/cli/plugins/view/plugin-view.ts
+  s_4b808c35ba869a::t_acb65047a58a44 172
+src/cli/skills/guides/orca-plugin-authoring/references/workflow.md
+  s_4b808c35ba869a::t_d7b8ec7f44a292 59,61-65
+src/cli/specs/plugin-view.ts
+  s_4b808c35ba869a::t_4bd57202e4a57c 57-59
+src/main/plugins/view/plugin-html-shot-acts.ts
+  s_4b808c35ba869a::t_4a779871c6b320 1-84
+src/main/plugins/view/plugin-shot-policy.ts
+  s_4b808c35ba869a::t_73e9676d2346b2 1,32,35-36,38,41-42
+src/main/plugins/view/plugin-view-desktop.ts
+  s_4b808c35ba869a::t_e59dcb65e6ee51 32,165,191,214,216-220,222-231,264-265
+src/shared/plugins/view/plugin-shot-acts.ts
+  s_4b808c35ba869a::t_6cf46b25ac907c 5,9
+src/shared/plugins/view/plugin-view-replies.ts
+  s_4b808c35ba869a::t_b971e05987ee16 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "5d8e27b2bf45ff0f2c8de0e2decf5237a307a57e",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

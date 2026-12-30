@@ -1,0 +1,31 @@
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-manual-switch-mail.test.ts
+  s_4b808c35ba869a::t_8c1da5e61fb42d 22,33-34,82,197,199-200,461-468,470-479,485-489,515-517
+src/main/native-chat/agent-session-wire/host/testing/structured-agent-session-usage-limit-relaunched-chat.test-fixture.ts
+  s_4b808c35ba869a::t_b375223c2f30bd 52-75,85-86,96-108,127-146
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-host-background.ts
+  s_4b808c35ba869a::t_79b8a49ac677d5 176-178
+src/main/native-chat/agent-session-wire/recovery/structured-agent-session-usage-limit-disposition.ts
+  s_4b808c35ba869a::t_92e1b5fc2693fa 1,49-50,53-54,56-65,67-70,76
+src/main/runtime/agent-session/records/agent-session-record-options.ts
+  s_4b808c35ba869a::t_d86b59ec24afb6 46-54,117,122-128
+src/main/runtime/agent-session/records/agent-session-record-provider-switch.ts
+  s_4b808c35ba869a::t_a7fea5b9aec9be 96
+src/shared/agent-session/lifecycle/provider-switch/agent-session-provider-switch.ts
+  s_4b808c35ba869a::t_08e7b320b63478 91-92,314,331-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "0d25d4025df71be09b6e06249b60022d58dd936a",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
