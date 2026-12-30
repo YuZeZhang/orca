@@ -1,0 +1,25 @@
+src/main/telegram/telegram-format.test.ts
+  s_4b808c35ba869a::t_40b6de69fc3079 114-118
+src/main/telegram/telegram-format.ts
+  s_4b808c35ba869a::t_a2893571fc9b40 4-9
+src/main/telegram/telegram-markdown-blocks.ts
+  s_4b808c35ba869a::t_ff3dc255f912c4 1-20
+src/main/telegram/telegram-markdown-code.ts
+  s_4b808c35ba869a::t_eeb401b56b5242 3-4,64,67-68,70-75,78,81-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "b21693abd4a24d1be8476d2bc81cd5a2a013ad52",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
