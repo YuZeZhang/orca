@@ -1,0 +1,62 @@
+src/renderer/src/components/settings/notifications/ServerNotificationsPane.tsx
+  s_a8bfca68005156::t_9c9af225c62c93 2-3
+  s_a8bfca68005156::t_88d9ba93e008fd 39-44
+src/renderer/src/components/settings/page/settings-render-context.ts
+  s_a8bfca68005156::t_7763052350c0c7 2-3
+  s_a8bfca68005156::t_8d5258ce1fd079 61-73
+src/renderer/src/components/right-sidebar/ai-vault/panel/AiVaultPanelControls.tsx
+  s_a8bfca68005156::t_ff840a37cb1465 213
+  s_a8bfca68005156::t_f69307318af1bf 175
+  s_a8bfca68005156::t_8e62b237ecb65a 40
+src/renderer/src/components/settings/session-history/SessionHistorySettingsPane.tsx
+  s_a8bfca68005156::t_8c1cedac50e71a 38,40
+  s_a8bfca68005156::t_ce47336d35b8e8 250
+  s_a8bfca68005156::t_a4b4d1af934b9d 84-93,96,99,101
+  s_a8bfca68005156::t_cb6a67941d4360 13
+src/renderer/src/components/right-sidebar/ai-vault/scope/ai-vault-host-scope.ts
+  s_a8bfca68005156::t_eb143fc7e2446b 121-125,127-131,133,135-136
+  s_a8bfca68005156::t_8293a796b25fbb 102-103
+  s_a8bfca68005156::t_642047dae6e97b 23-24
+  s_a8bfca68005156::t_8cdebe875d815d 163-167,170-172,175-176,183-184,191
+  s_a8bfca68005156::t_f49966b223cbbf 5
+  s_a8bfca68005156::t_798a97367982a8 126,132
+  s_a8bfca68005156::t_766d8a339a8b26 169,179,181,187,189
+  s_a8bfca68005156::t_29692bae60d672 99
+src/renderer/src/components/settings/bots/bot-settings-computers.ts
+  s_a8bfca68005156::t_131d6344e76c7e 71-73
+  s_a8bfca68005156::t_474a61da1268e4 77
+  s_a8bfca68005156::t_740c48b0661685 107
+src/renderer/src/components/right-sidebar/ai-vault/search/ai-vault-search-hit-hosts.ts
+  s_a8bfca68005156::t_079be3a32126c6 6
+  s_a8bfca68005156::t_41c96cd95ebf48 18
+src/renderer/src/components/right-sidebar/ai-vault/search/AiVaultPanelSearch.tsx
+  s_a8bfca68005156::t_4bb14853bc76b5 65
+  s_a8bfca68005156::t_c7835544a7a61d 10
+src/renderer/src/components/settings/host-scope/SettingsHostScopePicker.tsx
+  s_a8bfca68005156::t_cbbd700f337f4d 45
+  s_a8bfca68005156::t_5c79e37f638990 2-8
+  s_a8bfca68005156::t_c59d0003bb9eef 59
+  s_a8bfca68005156::t_93216413a1d392 46-52,62,64-65,67
+src/renderer/src/components/settings/session-history/SessionHistoryServerRow.tsx
+  s_a8bfca68005156::t_8b9f34a35c7e86 28,36
+  s_a8bfca68005156::t_cddb3521fc3c6d 93,114
+src/renderer/src/components/settings/bots/BotSettingsGroups.tsx
+  s_a8bfca68005156::t_db5e6fdc41bb67 368-371,375,378-379,381
+  s_a8bfca68005156::t_03ff01f8ff7746 380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "19210d3f05df4f055383ca31d2cbe92f4b6eb7fd",
+  "prompts": {},
+  "sessions": {
+    "s_a8bfca68005156": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cf2b28c6-9ffa-4470-a3da-5eae22151dcf",
+        "model": "unknown"
+      },
+      "human_author": "yuzezhang <yuzezhang@trip.com>"
+    }
+  }
+}
