@@ -1,0 +1,19 @@
+src/main/plugins/view/plugin-html-shot-acts.ts
+  s_4b808c35ba869a::t_a6fdbfb7b030b6 1,15-16,19,29,32-36,39-40,46-68,96-102,104-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "c68a49a5d2639f06a80c16de2218e3f688509aeb",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}
