@@ -1,0 +1,45 @@
+src/cli/automations/automation-format.ts
+  s_4b808c35ba869a::t_22dceef7ab0b7d 19,44-45,58
+src/cli/automations/automations.ts
+  s_4b808c35ba869a::t_93dff7175b01b3 110,112-117
+src/cli/bots/bot-items.ts
+  s_4b808c35ba869a::t_ed8ad320e73ada 18,51-52,55-60,231,248
+src/cli/cli-main.ts
+  s_4b808c35ba869a::t_3c19412c81e0a1 13,135,234
+src/cli/discovery/flag-help-text.ts
+  s_4b808c35ba869a::t_422a7317bb7e7a 2-4
+src/cli/dispatch/dispatch.ts
+  s_4b808c35ba869a::t_37d62581451ee4 1,11
+src/cli/output/command-result-output.ts
+  s_4b808c35ba869a::t_ad1693a1695f40 1,8-9,14-15
+src/cli/output/listing-projection.ts
+  s_4b808c35ba869a::t_23bf87598677f4 1-443
+src/cli/projects/project.ts
+  s_4b808c35ba869a::t_bd0dad580b3f8e 93,98
+src/cli/projects/repo.ts
+  s_4b808c35ba869a::t_b689aad0487592 53,59
+src/cli/specs/index.ts
+  s_4b808c35ba869a::t_68f16b9c84192e 1,60,117-118
+src/cli/terminals/terminal.ts
+  s_4b808c35ba869a::t_9292f162359d4f 62,72
+src/cli/workspaces/worktree-ps.ts
+  s_4b808c35ba869a::t_db54544380ffe4 23,51-52
+src/cli/workspaces/worktree.ts
+  s_4b808c35ba869a::t_a88288b3458139 82,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "c92d0f4138d37adef946542eec95696ae467fd1a",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}
