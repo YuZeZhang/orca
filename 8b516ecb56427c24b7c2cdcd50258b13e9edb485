@@ -1,0 +1,29 @@
+src/renderer/src/components/bots/sidebar/BotSidebarOptionsMenu.tsx
+  s_4b808c35ba869a::t_f0f75a70097017 2-10,147-152
+src/renderer/src/components/bots/sidebar/rows/BotHoverDetails.tsx
+  s_4b808c35ba869a::t_b2408ba5804a95 14,46,49
+src/renderer/src/components/bots/sidebar/rows/BotRowActivityLine.tsx
+  s_4b808c35ba869a::t_4fd17a72f4a86c 20-21,30,65,76,222-244
+src/renderer/src/components/bots/sidebar/rows/bot-row-activity-line.ts
+  s_4b808c35ba869a::t_1ba65d6b16024d 3-4,48-80
+src/shared/bots/sidebar/bot-sidebar-view.ts
+  s_4b808c35ba869a::t_d0dc2f08aeff39 22,71
+src/shared/rpc-contract/client-ui/client-ui-bot-params.ts
+  s_4b808c35ba869a::t_e7ef70c96364ec 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "8b516ecb56427c24b7c2cdcd50258b13e9edb485",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

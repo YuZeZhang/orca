@@ -1,0 +1,19 @@
+src/renderer/src/components/bots/home-chat/use-bot-home-status.ts
+  s_4b808c35ba869a::t_79b81d8c93ae02 34,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "32842ff5f750ae6ce8212f78fede0ad4ec2036af",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

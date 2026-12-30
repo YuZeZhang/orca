@@ -1,0 +1,29 @@
+src/renderer/src/components/native-chat/composer/editor/NativeChatSkillPill.tsx
+  s_4b808c35ba869a::t_4db00ca35edd6a 15-18,30
+src/renderer/src/components/native-chat/composer/editor/native-chat-composer-input.ts
+  s_4b808c35ba869a::t_b81368d8775dd2 52-58
+src/renderer/src/components/native-chat/composer/editor/native-chat-prompt-document.ts
+  s_4b808c35ba869a::t_7ae3c5a522a639 41-45,56
+src/renderer/src/components/native-chat/composer/editor/native-chat-prompt-input-adapter.ts
+  s_4b808c35ba869a::t_3c49bf336a2e42 261,268
+src/renderer/src/components/native-chat/composer/pickers/NativeChatAutocompleteMenus.tsx
+  s_4b808c35ba869a::t_0a1199560cdf9c 129,165,173,182-185,211,215
+src/renderer/src/components/native-chat/composer/pickers/use-native-chat-picker-completion.ts
+  s_4b808c35ba869a::t_837b6bf8903370 107-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "3f40f36693efb3a32e0e906e27b3b95eeecef6c1",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}
