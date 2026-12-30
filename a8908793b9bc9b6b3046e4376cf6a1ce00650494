@@ -1,0 +1,21 @@
+src/renderer/src/components/bots/sidebar/rows/BotRowActivityLine.tsx
+  s_4b808c35ba869a::t_9f19cda464d899 30,167-168,173,226,231-232,235,237-238,245-253
+src/renderer/src/components/bots/sidebar/rows/bot-row-activity-line.ts
+  s_4b808c35ba869a::t_d4b990c0bc2830 4-6,51-64,68,76-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "a8908793b9bc9b6b3046e4376cf6a1ce00650494",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}

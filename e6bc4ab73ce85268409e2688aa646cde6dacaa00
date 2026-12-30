@@ -1,0 +1,35 @@
+src/cli/browser/browser-tab.ts
+  s_4b808c35ba869a::t_ae81a4dbd8fd27 1,177-202
+src/main/browser/desktop-browser-bridge/desktop-browser-bridge-executor.ts
+  s_4b808c35ba869a::t_cda4412a7aadf1 11-12,90-115
+src/main/runtime/desktop-browser-bridge/desktop-browser-bridge-route.ts
+  s_4b808c35ba869a::t_cc82974e5fe078 4,150-166
+src/main/runtime/desktop-browser-bridge/desktop-browser-bridge-routing-state.ts
+  s_4b808c35ba869a::t_da12234c642a26 217-232
+src/main/runtime/rpc/methods/browser/browser-core.ts
+  s_4b808c35ba869a::t_7ce781e5a1ba50 26,121-128
+src/renderer/src/app-shell/ipc-events/browser/browser-tab-close-with-reply.ts
+  s_4b808c35ba869a::t_5ab56cc68e6ef5 82-89
+src/shared/browser/client-hosting/desktop-browser-bridge-protocol.ts
+  s_4b808c35ba869a::t_5aff4595e29558 28,32,107,125
+src/shared/rpc-contract/browser/browser-interaction-params.ts
+  s_4b808c35ba869a::t_a13256e0e0a0ce 108-119
+src/shared/rpc-contract/browser/browser-rpc-results.ts
+  s_4b808c35ba869a::t_5cd8f5ffa4110b 155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "e6bc4ab73ce85268409e2688aa646cde6dacaa00",
+  "prompts": {},
+  "sessions": {
+    "s_4b808c35ba869a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb5e-05f3-7e90-a447-aa6f1c34cfc1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YuZeZhang <104606532+YuZeZhang@users.noreply.github.com>"
+    }
+  }
+}
